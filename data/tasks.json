@@ -1,0 +1,13 @@
+[
+  {
+    "id": 1,
+    "title": "asdfgh",
+    "description": "sdfgh",
+    "date": "2026-12-27",
+    "time": "20:00",
+    "event": "",
+    "complete": false,
+    "reminder10MinSent": false,
+    "alarmSent": false
+  }
+]
